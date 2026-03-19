@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>WeatherSphere - Intelligent Weather Forecast</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+
+<body>
+
+<!-- NAVBAR -->
+
+<nav class="navbar">
+
+<h1 class="logo">WeatherSphere</h1>
+
+<div class="nav-links">
+<a href="#">Home</a>
+<a href="#">Forecast</a>
+<a href="#">AI Assistant</a>
+</div>
+
+</nav>
+
+
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+<h2>Know Your Weather, Plan Your Day</h2>
+
+<p>Real-time weather updates with AI-powered insights</p>
+
+
+<div class="search-box">
+
+<input type="text" id="cityInput" placeholder="Enter city name">
+
+<button id="searchBtn">Search</button>
+
+<button id="voiceBtn">🎤 Speak City</button>
+
+</div>
+
+</section>
+
+
+
+<!-- WEATHER SECTION -->
+
+<section class="weather-section">
+
+<div class="weather-card" id="weatherCard">
+
+<h2 id="cityName"></h2>
+
+<img id="weatherIcon" class="weather-icon">
+
+<div class="temp" id="temperature"></div>
+
+<div class="desc" id="description"></div>
+
+
+<div class="details">
+
+<span id="humidity"></span>
+
+<span id="wind"></span>
+
+</div>
+
+</div>
+
+
+<!-- EXTRA WEATHER DETAILS -->
+
+<div class="extra-details">
+
+<div class="detail-box">
+<p>Wind</p>
+<span id="windKph"></span>
+</div>
+
+<div class="detail-box">
+<p>Humidity</p>
+<span id="humidityValue"></span>
+</div>
+
+<div class="detail-box">
+<p>Pressure</p>
+<span id="pressure"></span>
+</div>
+
+<div class="detail-box">
+<p>Sunrise</p>
+<span id="sunrise"></span>
+</div>
+
+<div class="detail-box">
+<p>Sunset</p>
+<span id="sunset"></span>
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- HOURLY FORECAST -->
+
+<section class="forecast-section">
+
+<h2>Hourly Forecast</h2>
+
+<div class="hourly-container" id="hourlyForecast"></div>
+
+</section>
+
+
+
+<!-- 7 DAY FORECAST -->
+
+<section class="forecast-section">
+
+<h2>7 Day Forecast</h2>
+
+<div class="forecast-container" id="forecast"></div>
+
+</section>
+
+
+
+<!-- AI WEATHER ASSISTANT -->
+
+<section class="chatbot-section">
+
+<h2>AI Weather Assistant</h2>
+
+<div class="chatbot-container">
+
+<div id="chatBox"></div>
+
+<div class="chat-input">
+
+<input type="text" id="chatInput" placeholder="Ask about weather..." />
+
+<button id="sendBtn">Send</button>
+
+</div>
+
+</div>
+
+</section>
+
+
+
+<!-- VOICE SEARCH -->
+
+<section class="voice-section">
+
+<h2>Voice Weather Search</h2>
+
+<p>Click the microphone and speak a city name</p>
+
+<button class="voice-button" id="voiceBtn2">🎤 Start Voice Search</button>
+
+<p id="voiceStatus"></p>
+
+</section>
+
+
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+<p>© 2026 WeatherSphere | Smart Weather Forecast</p>
+
+</footer>
+
+
+
+<script src="script.js"></script>
+
+</body>
+
+</html>
